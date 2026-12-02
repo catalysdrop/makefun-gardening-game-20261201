@@ -1,6 +1,8 @@
 # Taman Embun — Kebun sendiri, panen sendiri
 
-[![make.fun bounty](https://make.fun/badge/bounty/best-gardening-game-20261201-2200)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/catalysdrop/makefun-gardening-game-20261201/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/catalysdrop/makefun-gardening-game-20261201/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 [![Node >= 22.18](https://img.shields.io/badge/Node-%3E%3D%2022.18-brightgreen)](https://nodejs.org/en/download)
 [![License MIT](https://img.shields.io/badge/License-MIT-blue)](./LICENSE)
 
